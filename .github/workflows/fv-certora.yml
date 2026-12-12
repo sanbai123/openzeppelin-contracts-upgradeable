@@ -148,3 +148,4 @@ jobs:
             xargs -r -I{} gh api -X DELETE "repos/$GITHUB_REPOSITORY/issues/comments/{}"
 
 # poc-enable-workflows: harmless comment added to register this workflow in the fork
+# trigger2
